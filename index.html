@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eid Mubarak - Interactive Gift</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75'>🎁</text></svg>">
+    <meta name="theme-color" content="#667eea">
+</head>
+<body>
+    <div class="stars"></div>
+    <canvas id="particleCanvas"></canvas>
+    
+    <div class="container">
+        <!-- Welcome Screen -->
+        <div class="screen welcome-screen active">
+            <div class="content">
+                <div class="welcome-header">
+                    <h1 class="welcome-title">🌙 A Special Moment for You 🌙</h1>
+                    <p class="welcome-intro">This Eid, I wanted to share something from my heart...</p>
+                </div>
+                <div class="gift-box" id="giftBox">
+                    <div class="gift-top">
+                        <div class="bow"></div>
+                    </div>
+                    <div class="gift-body">
+                        <p class="gift-text">🎁</p>
+                    </div>
+                </div>
+                <h1 class="welcome-text">Open Your Gift</h1>
+                <p class="subtitle">A moment of joy, love, and blessings await inside...</p>
+                <p class="welcome-hint">✨ Click the gift to begin ✨</p>
+            </div>
+        </div>
+
+        <!-- Greeting Screen -->
+        <div class="screen greeting-screen">
+            <div class="content">
+                <div class="greeting-card">
+                    <div class="moon-decoration"></div>
+                    <h1 class="main-greeting">
+                        <span class="word" style="animation-delay: 0s">Eid</span>
+                        <span class="word" style="animation-delay: 0.2s">Mubarak</span>
+                    </h1>
+                    <div class="greeting-message">
+                        <p class="greeting-line">From Ammar Ali Khan,</p>
+                        <p class="greeting-line">With heartfelt wishes on this blessed day.</p>
+                    </div>
+                    <div class="heart-divider">💚</div>
+                    <p class="greeting-main-text">
+                        Eid Mubarak! May this sacred festival fill your heart with joy, 
+                        your home with laughter, and your life with endless blessings.
+                    </p>
+                    <div class="blessings-list">
+                        <div class="blessing-item">✨ May your heart overflow with happiness</div>
+                        <div class="blessing-item">🌙 May peace and harmony surround you</div>
+                        <div class="blessing-item">💚 May Allah bless all your endeavors</div>
+                        <div class="blessing-item">🌟 May this Eid bring prosperity and joy</div>
+                    </div>
+                    <div class="lanterns">
+                        <div class="lantern"></div>
+                        <div class="lantern"></div>
+                        <div class="lantern"></div>
+                    </div>
+                </div>
+                <button class="next-btn" onclick="goToWishes()">See More Wishes for You →</button>
+            </div>
+        </div>
+
+        <!-- Wishes Screen -->
+        <div class="screen wishes-screen">
+            <div class="content">
+                <h2 class="wishes-title">Special Wishes for You</h2>
+                <div class="wishes-container">
+                    <div class="wish-card" data-wish="1">
+                        <div class="wish-emoji">🌙</div>
+                        <p>May your heart be filled with the peace of Eid</p>
+                    </div>
+                    <div class="wish-card" data-wish="2">
+                        <div class="wish-emoji">✨</div>
+                        <p>May Allah accept from all of us good deeds and sincere intentions</p>
+                    </div>
+                    <div class="wish-card" data-wish="3">
+                        <div class="wish-emoji">💚</div>
+                        <p>May this blessed day brings joy to your family and loved ones</p>
+                    </div>
+                    <div class="wish-card" data-wish="4">
+                        <div class="wish-emoji">🎉</div>
+                        <p>May all your dreams and hopes come true this blessed season</p>
+                    </div>
+                    <div class="wish-card" data-wish="5">
+                        <div class="wish-emoji">🌟</div>
+                        <p>May you be blessed with health, happiness, and prosperity</p>
+                    </div>
+                    <div class="wish-card" data-wish="6">
+                        <div class="wish-emoji">💫</div>
+                        <p>Sending you warmest greetings and heartfelt wishes on this beautiful occasion</p>
+                    </div>
+                </div>
+                <button class="next-btn" onclick="goHome()">Back to Home ←</button>
+            </div>
+        </div>
+
+        <!-- Confetti Container -->
+        <div class="confetti-container" id="confettiContainer"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
